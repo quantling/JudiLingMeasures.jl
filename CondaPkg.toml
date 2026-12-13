@@ -3,6 +3,7 @@
 [deps]
 pandas = ""
 numpy = ""
+python = ">=3.10,<3.14"
 
 [pip.deps]
 discriminative-lexicon-model = ""
